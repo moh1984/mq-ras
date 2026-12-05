@@ -1,0 +1,46 @@
+{
+ "points": [
+  {
+   "name": "Direct parity (non-adaptive)",
+   "rob": 87.24489795918367,
+   "pe": 0.016581632653061285,
+   "grp": "ablation",
+   "nimg": 392
+  },
+  {
+   "name": "MQ-RAS, full band",
+   "rob": 99.23469387755102,
+   "pe": 0.11224489795918363,
+   "grp": "ours",
+   "nimg": 392
+  },
+  {
+   "name": "MQ-RAS-S (max_freq 8)",
+   "rob": 97.33333333333334,
+   "pe": 0.19961734693877548,
+   "grp": "ours",
+   "nimg": 150
+  },
+  {
+   "name": "MQ-RAS-S (max_freq 6)",
+   "rob": 98.66666666666667,
+   "pe": 0.28890306122448983,
+   "grp": "ours",
+   "nimg": 150
+  },
+  {
+   "name": "DMAS/GMAS, fixed QF=70",
+   "rob": 29.375,
+   "pe": 0.37499999999999994,
+   "grp": "baseline",
+   "nimg": 160
+  },
+  {
+   "name": "SIGN-based (Qiao-style)",
+   "rob": 93.33333333333333,
+   "pe": 0.0,
+   "grp": "baseline",
+   "nimg": 150
+  }
+ ]
+}

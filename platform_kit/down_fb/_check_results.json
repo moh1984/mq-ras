@@ -1,0 +1,302 @@
+{
+ "stego_dir": "platform_kit\\stego_paper",
+ "download_dir": "down_fb",
+ "preset": "paper",
+ "n_stego": 41,
+ "n_downloaded": 41,
+ "recovered": 40,
+ "recovery_pct": 97.5609756097561,
+ "resized": 0,
+ "unrecovered_stego_idx": [
+  47
+ ],
+ "per_image": [
+  {
+   "file": "930131519_40385944494384873_1536369841993428472_n.jpg",
+   "recovered": true,
+   "stego_idx": 9,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "930288469_40385944487718207_7404879789084712852_n.jpg",
+   "recovered": true,
+   "stego_idx": 8,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "930288469_40385945007718155_1352220732460650797_n.jpg",
+   "recovered": true,
+   "stego_idx": 28,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "930288521_40385945641051425_5616488602454284813_n.jpg",
+   "recovered": true,
+   "stego_idx": 15,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "930288540_40385945491051440_6440670562618638936_n.jpg",
+   "recovered": true,
+   "stego_idx": 30,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "931736236_40385946481051341_7471476315474495956_n.jpg",
+   "recovered": true,
+   "stego_idx": 36,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "931736296_40385947214384601_2894598167294577106_n.jpg",
+   "recovered": true,
+   "stego_idx": 41,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "931736319_40385945634384759_3459547061663904709_n.jpg",
+   "recovered": true,
+   "stego_idx": 31,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "931736361_40385947741051215_6048003626495794194_n.jpg",
+   "recovered": true,
+   "stego_idx": 44,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "931787164_40385944424384880_1917951828227330406_n.jpg",
+   "recovered": true,
+   "stego_idx": 24,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "931892153_40385944964384826_6273245165516270026_n.jpg",
+   "recovered": true,
+   "stego_idx": 11,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "932123216_40385946504384672_6818244879390457027_n.jpg",
+   "recovered": true,
+   "stego_idx": 37,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "932254203_40385947801051209_6207589580679802264_n.jpg",
+   "recovered": true,
+   "stego_idx": 45,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "932331596_40385944484384874_3005959724746276612_n.jpg",
+   "recovered": true,
+   "stego_idx": 25,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "932738964_40385944137718242_8044635474829717621_n.jpg",
+   "recovered": true,
+   "stego_idx": 2,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "932933144_40385944101051579_689528962330422225_n.jpg",
+   "recovered": true,
+   "stego_idx": 22,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "933316616_40385945734384749_3619102789758301941_n.jpg",
+   "recovered": true,
+   "stego_idx": 16,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "933374227_40385946067718049_1014786512516961136_n.jpg",
+   "recovered": true,
+   "stego_idx": 17,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "933506659_40385947571051232_1373484318330718942_n.jpg",
+   "recovered": true,
+   "stego_idx": 43,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "933529237_40385944111051578_4576867789680711052_n.jpg",
+   "recovered": true,
+   "stego_idx": 21,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "933572439_40385945024384820_4240155168040926325_n.jpg",
+   "recovered": true,
+   "stego_idx": 12,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "933572443_40385946654384657_5681768277992709757_n.jpg",
+   "recovered": true,
+   "stego_idx": 20,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "933884084_40385945611051428_2022973193711628851_n.jpg",
+   "recovered": true,
+   "stego_idx": 14,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "933884085_40385946247718031_5310530770059387983_n.jpg",
+   "recovered": true,
+   "stego_idx": 18,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "934386759_40385947104384612_7843821837776868306_n.jpg",
+   "recovered": true,
+   "stego_idx": 40,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "934429255_40385945731051416_7998284116824806064_n.jpg",
+   "recovered": true,
+   "stego_idx": 33,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "934429271_40385944577718198_6459184979549421581_n.jpg",
+   "recovered": true,
+   "stego_idx": 10,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "935146895_40385944544384868_3088943061471070252_n.jpg",
+   "recovered": true,
+   "stego_idx": 26,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "935417077_40385946904384632_4862851948069003301_n.jpg",
+   "recovered": true,
+   "stego_idx": 39,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "935474023_40385948047717851_5179008416283662649_n.jpg",
+   "recovered": false,
+   "stego_idx": null,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "935673258_40385946804384642_2013033065058907688_n.jpg",
+   "recovered": true,
+   "stego_idx": 38,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "935989834_40385944134384909_8700867165847392758_n.jpg",
+   "recovered": true,
+   "stego_idx": 0,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "936062306_40385945211051468_8794273232274328614_n.jpg",
+   "recovered": true,
+   "stego_idx": 29,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "936199912_40385946384384684_451940667922460653_n.jpg",
+   "recovered": true,
+   "stego_idx": 19,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "936448328_40385944084384914_2867383419893646333_n.jpg",
+   "recovered": true,
+   "stego_idx": 23,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "936889472_40385947334384589_1741171702684969127_n.jpg",
+   "recovered": true,
+   "stego_idx": 42,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "936939955_40385944874384835_2110291454258523174_n.jpg",
+   "recovered": true,
+   "stego_idx": 27,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "937097254_40385946224384700_7778378045835689920_n.jpg",
+   "recovered": true,
+   "stego_idx": 35,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "937151521_40385944091051580_7035443599835494709_n.jpg",
+   "recovered": true,
+   "stego_idx": 1,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "937259415_40385945951051394_6912720966431516227_n.jpg",
+   "recovered": true,
+   "stego_idx": 34,
+   "quality": 88,
+   "resized": false
+  },
+  {
+   "file": "937461866_40385945191051470_8399813502244162336_n.jpg",
+   "recovered": true,
+   "stego_idx": 13,
+   "quality": 88,
+   "resized": false
+  }
+ ]
+}

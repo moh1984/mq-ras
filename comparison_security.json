@@ -1,0 +1,8 @@
+{
+ "n_covers": 784,
+ "config": "DMAS-fixed70, 64 B",
+ "bpnzac": 0.22458401845975987,
+ "pe_before_upload": 0.37499999999999994,
+ "pe_after_channel": 0.375,
+ "seconds": 309.92159366607666
+}

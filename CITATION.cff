@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite the paper below."
+title: "MQ-RAS: Robust Adaptive JPEG Data Hiding for Social-Network Channels"
+type: software
+authors:
+  - family-names: "Alkhazaleh"
+    given-names: "Mohammad"
+    affiliation: "Department of Computer Science, Faculty of Information Technology, Isra University, Amman, Jordan"
+    email: "m.alkhazaleh@iu.edu.jo"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add before publication
+  - family-names: "Baklizi"
+    given-names: "Mahmoud"
+    affiliation: "Department of Computer Science, Faculty of Information Technology, University of Petra, Amman, Jordan"
+    email: "mbaklizi@uop.edu.jo"
+  - family-names: "Alzghoul"
+    given-names: "Musab"
+    affiliation: "Department of Computer Science, Faculty of Information Technology, Isra University, Amman, Jordan"
+  - family-names: "Al Sardy"
+    given-names: "Loui"
+    affiliation: "Friedrich-Alexander-Universität Erlangen-Nürnberg, Erlangen, Germany"
+repository-code: "https://github.com/moh1984/mq-ras"
+license: MIT
+version: "3.2"
+date-released: "2026-12-05"
+keywords:
+  - "robust data hiding"
+  - "JPEG"
+  - "recompression"
+  - "syndrome-trellis codes"
+  - "social networks"
+  - "steganalysis"
+preferred-citation:
+  type: article
+  title: "Robust Adaptive JPEG Data Hiding for Social-Network Channels with Unknown Recompression Quality"
+  authors:
+    - family-names: "Alkhazaleh"
+      given-names: "Mohammad"
+    - family-names: "Baklizi"
+      given-names: "Mahmoud"
+    - family-names: "Alzghoul"
+      given-names: "Musab"
+    - family-names: "Al Sardy"
+      given-names: "Loui"
+  year: 2026
+  notes: "Manuscript under review. Journal, volume and DOI will be added on acceptance."

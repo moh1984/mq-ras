@@ -1,0 +1,59 @@
+{
+ "n_covers": 1000,
+ "n_sources": 1000,
+ "detector": "DCTR-8000 + FLD ensemble (51 x 800-dim)",
+ "results": [
+  {
+   "config": "Sanity: random \u00b11 on 10% of AC",
+   "pe_before_upload": 0.0,
+   "pe_after_channel": 0.0
+  },
+  {
+   "config": "MQ-RDM v0.2, 32 B",
+   "pe_before_upload": 0.019500000000000017,
+   "pe_after_channel": 0.019499999999999962,
+   "bpnzac": 0.14158466670948833,
+   "changes": 283.791
+  },
+  {
+   "config": "MQ-RDM v0.2, 64 B",
+   "pe_before_upload": 0.021499999999999964,
+   "pe_after_channel": 0.022499999999999964,
+   "bpnzac": 0.17676610492956527,
+   "changes": 351.264
+  },
+  {
+   "config": "MQ-RDM v0.2, 128 B",
+   "pe_before_upload": 0.010499999999999954,
+   "pe_after_channel": 0.01150000000000001,
+   "bpnzac": 0.26570231037374836,
+   "changes": 530.28
+  },
+  {
+   "config": "Direct parity, 32 B",
+   "pe_before_upload": 0.0010000000000000009,
+   "pe_after_channel": 0.0009999999999999454,
+   "bpnzac": 0.1349124060957458,
+   "changes": 472.147
+  },
+  {
+   "config": "Direct parity, 64 B",
+   "pe_before_upload": 0.0004999999999999449,
+   "pe_after_channel": 0.0004999999999999449,
+   "bpnzac": 0.16837904946833393,
+   "changes": 593.961
+  },
+  {
+   "config": "Direct parity, 128 B",
+   "pe_before_upload": 0.0,
+   "pe_after_channel": 0.0,
+   "bpnzac": 0.23531233621351014,
+   "changes": 855.264
+  },
+  {
+   "config": "MQ-RDM v0.1 (spatial), 64 B",
+   "pe_after_channel": 0.04999999999999999,
+   "pe_before_upload": null
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "n_covers": 784,
+ "results": [
+  {
+   "config": "max_freq 6 (mid-band)",
+   "max_freq": 6,
+   "bpnzac": 0.2115478668023614,
+   "changes": 341.0,
+   "pe_before_upload": 0.28890306122448983,
+   "pe_after_channel": 0.2971938775510204
+  },
+  {
+   "config": "max_freq 8",
+   "max_freq": 8,
+   "bpnzac": 0.20897015486865983,
+   "changes": 334.70025510204084,
+   "pe_before_upload": 0.19961734693877548,
+   "pe_after_channel": 0.2079081632653061
+  },
+  {
+   "config": "max_freq 99 (all robust)",
+   "max_freq": 99,
+   "bpnzac": 0.20836591667830087,
+   "changes": 336.38647959183675,
+   "pe_before_upload": 0.11224489795918363,
+   "pe_after_channel": 0.11862244897959184
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "n_covers": 784,
+ "config": "GMAS-style, cover QF 70, 64 B",
+ "bpnzac": 0.22458401845975987,
+ "changes": 349.53826530612247,
+ "pe_before_upload": 0.16007653061224497,
+ "pe_after_channel": 0.16900510204081637,
+ "seconds": 207.0730459690094
+}

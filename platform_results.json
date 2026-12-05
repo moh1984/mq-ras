@@ -1,0 +1,9 @@
+{
+  "note": "Real-platform recovery measured by the authors (Dec 2026). Stego = 256x256 grayscale JPEG at QF_min=70, 64-byte message, development covers. Each image uploaded through the platform's normal photo path, downloaded, and the message re-extracted blindly. Quality is the tool's approximate estimate of the platform's output JPEG quality. Per-image logs: platform_kit/down_*/_check_results.json.",
+  "message_bytes": 64,
+  "n_uploaded": 41,
+  "platforms": [
+    {"platform": "WhatsApp", "mode": "photo (standard, non-HD)", "n": 41, "recovered": 41, "est_quality": 66, "resized": 0, "unrecovered_idx": []},
+    {"platform": "Facebook", "mode": "post / album, downloaded at full size", "n": 41, "recovered": 40, "est_quality": 88, "resized": 0, "unrecovered_idx": [47]}
+  ]
+}

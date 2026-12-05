@@ -1,0 +1,300 @@
+{
+ "stego_dir": "platform_kit\\stego_paper",
+ "download_dir": "down_wa_photo",
+ "preset": "paper",
+ "n_stego": 41,
+ "n_downloaded": 41,
+ "recovered": 41,
+ "recovery_pct": 100.0,
+ "resized": 0,
+ "unrecovered_stego_idx": [],
+ "per_image": [
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (1).jpeg",
+   "recovered": true,
+   "stego_idx": 1,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (10).jpeg",
+   "recovered": true,
+   "stego_idx": 15,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (11).jpeg",
+   "recovered": true,
+   "stego_idx": 16,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (12).jpeg",
+   "recovered": true,
+   "stego_idx": 17,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (13).jpeg",
+   "recovered": true,
+   "stego_idx": 18,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (14).jpeg",
+   "recovered": true,
+   "stego_idx": 19,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (15).jpeg",
+   "recovered": true,
+   "stego_idx": 20,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (16).jpeg",
+   "recovered": true,
+   "stego_idx": 21,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (17).jpeg",
+   "recovered": true,
+   "stego_idx": 22,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (18).jpeg",
+   "recovered": true,
+   "stego_idx": 23,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (19).jpeg",
+   "recovered": true,
+   "stego_idx": 24,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (2).jpeg",
+   "recovered": true,
+   "stego_idx": 2,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (20).jpeg",
+   "recovered": true,
+   "stego_idx": 25,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (21).jpeg",
+   "recovered": true,
+   "stego_idx": 26,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (22).jpeg",
+   "recovered": true,
+   "stego_idx": 27,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (23).jpeg",
+   "recovered": true,
+   "stego_idx": 28,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (24).jpeg",
+   "recovered": true,
+   "stego_idx": 29,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (25).jpeg",
+   "recovered": true,
+   "stego_idx": 30,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (26).jpeg",
+   "recovered": true,
+   "stego_idx": 31,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (27).jpeg",
+   "recovered": true,
+   "stego_idx": 33,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (28).jpeg",
+   "recovered": true,
+   "stego_idx": 34,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (29).jpeg",
+   "recovered": true,
+   "stego_idx": 35,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (3).jpeg",
+   "recovered": true,
+   "stego_idx": 8,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (30).jpeg",
+   "recovered": true,
+   "stego_idx": 36,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (31).jpeg",
+   "recovered": true,
+   "stego_idx": 37,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (32).jpeg",
+   "recovered": true,
+   "stego_idx": 38,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (33).jpeg",
+   "recovered": true,
+   "stego_idx": 39,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (34).jpeg",
+   "recovered": true,
+   "stego_idx": 40,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (35).jpeg",
+   "recovered": true,
+   "stego_idx": 41,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (36).jpeg",
+   "recovered": true,
+   "stego_idx": 42,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (37).jpeg",
+   "recovered": true,
+   "stego_idx": 43,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (38).jpeg",
+   "recovered": true,
+   "stego_idx": 44,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (39).jpeg",
+   "recovered": true,
+   "stego_idx": 45,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (4).jpeg",
+   "recovered": true,
+   "stego_idx": 9,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (40).jpeg",
+   "recovered": true,
+   "stego_idx": 47,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (5).jpeg",
+   "recovered": true,
+   "stego_idx": 10,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (6).jpeg",
+   "recovered": true,
+   "stego_idx": 11,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (7).jpeg",
+   "recovered": true,
+   "stego_idx": 12,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (8).jpeg",
+   "recovered": true,
+   "stego_idx": 13,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21 (9).jpeg",
+   "recovered": true,
+   "stego_idx": 14,
+   "quality": 66,
+   "resized": false
+  },
+  {
+   "file": "WhatsApp Image 2026-12-04 at 22.28.21.jpeg",
+   "recovered": true,
+   "stego_idx": 0,
+   "quality": 66,
+   "resized": false
+  }
+ ]
+}

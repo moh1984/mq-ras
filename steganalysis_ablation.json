@@ -1,0 +1,14 @@
+[
+ {
+  "config": "QIM only (no PLC, no ECC), 64 B",
+  "changed_pixels": 0.310344715507663,
+  "pe_png": 0.3399234693877551,
+  "pe_jpeg75": 0.30994897959183676
+ },
+ {
+  "config": "MQ-RDM K=2 positions, 64 B",
+  "changed_pixels": 0.4178123474121094,
+  "pe_png": 0.2889030612244898,
+  "pe_jpeg75": 0.2940051020408163
+ }
+]

@@ -1,0 +1,17 @@
+# Core dependencies — minimum versions, broadly installable across platforms.
+# (Exact pins are intentionally avoided so `pip install -r requirements.txt`
+#  resolves to wheels available for your OS/Python.)
+numpy>=1.24
+scipy>=1.10
+pillow>=9.0
+scikit-image>=0.20
+scikit-learn>=1.1
+reedsolo>=1.7
+cryptography>=38.0
+jpeglib>=1.0
+numba>=0.57
+matplotlib>=3.6
+
+# Optional — only needed to TRAIN the SRNet deep detector (train_srnet.py).
+# Install separately if required:
+#   pip install torch

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+feat_cache/
+*.pdf
+~$*
+.DS_Store
+.ipynb_checkpoints/
+feat_cache_enc/
+*.jsonl

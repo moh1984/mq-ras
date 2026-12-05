@@ -1,0 +1,47 @@
+{
+ "n_covers": 784,
+ "n_sources": 16,
+ "message_bytes": 64,
+ "detector": "DCTR-8000 + FLD ensemble (51 x 800-dim), 5-fold CV grouped by source",
+ "note": "development set; P_E here is optimistic in absolute terms (ALASKA2 is far harsher, paper Sec. 6.6)",
+ "results": {
+  "MQ-RAS (paper)": {
+   "verified_pct": 99.10714285714286,
+   "changes": 336.46173469387753,
+   "bpnzac": 0.20779755060728558,
+   "all_pairs": {
+    "n_pairs": 784,
+    "pe_before_upload": 0.11862244897959179,
+    "pe_after_channel": 0.1205357142857143
+   },
+   "verified_only": {
+    "n_pairs": 777,
+    "pe_before_upload": 0.1036036036036036,
+    "pe_after_channel": 0.10296010296010294
+   }
+  },
+  "MQ-RAS-T6": {
+   "verified_pct": 54.974489795918366,
+   "changes": 545.968112244898,
+   "bpnzac": 0.3849977932538789,
+   "all_pairs": {
+    "n_pairs": 784,
+    "pe_before_upload": 0.13839285714285715,
+    "pe_after_channel": 0.13329081632653056
+   },
+   "verified_only": {
+    "n_pairs": 431,
+    "pe_before_upload": 0.11020881670533644,
+    "pe_after_channel": 0.11368909512761022
+   }
+  },
+  "Table cue: IJG cover vs envelope cover (no message)": {
+   "all_pairs": {
+    "n_pairs": 784,
+    "pe_before_upload": 0.0,
+    "pe_after_channel": 0.0006377551020407823
+   }
+  }
+ },
+ "seconds": 3509.1088905334473
+}

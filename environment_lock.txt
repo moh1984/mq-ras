@@ -1,0 +1,42 @@
+# environment_lock.txt — reference environment (informational)
+#
+# WHAT THIS IS: the versions below are those of the Linux/CPU sandbox in which
+# the released scripts were last run end-to-end and reproduced the pipeline.
+# They are provided as a concrete, known-good reference point.
+#
+# WHAT THIS IS NOT: this is NOT a forensic, per-file record of the exact versions
+# under which each committed result file was originally produced — those runs
+# span several sessions and were not version-pinned at the time. We do not claim
+# byte-identical provenance, and re-runs are not bit-for-bit identical in any
+# case: the data-dependent steps use fixed seeds (numpy.random.default_rng with
+# explicit offsets), but every embedding draws a fresh random salt and nonce, as
+# AES-GCM requires, so figures vary slightly between runs. An independent re-run
+# deviated by at most 2.3 percentage points in recovery and 0.011 in P_E
+# (see verification/).
+#
+# HOW TO REPRODUCE: install from requirements.txt (the supported minimum floor,
+# which resolves across platforms), run the scripts, and record your own
+# `pip freeze` alongside the results you regenerate. The versions below may be
+# ahead of, or behind, what resolves on your platform; treat them as a reference,
+# not a hard requirement.
+
+python: 3.13   # supported range: 3.11–3.14
+
+# Reference sandbox versions (informational — see note above):
+numpy==2.5.3
+scipy==1.18.1
+pillow==12.3.0
+scikit-image==0.26.0
+scikit-learn==1.9.1
+reedsolo==1.7.0
+cryptography==50.0.1
+jpeglib==1.0.2
+numba==0.68.1
+llvmlite==0.50.0
+matplotlib==3.11.2
+# Optional — SRNet deep detector only (srnet.py / train_srnet.py):
+torch==2.15.0
+
+# The JPEG channel simulators in channels.py depend on jpeglib's bundled
+# libjpeg / mozjpeg builds; non-Pillow encoder recovery numbers are tied to the
+# builds shipped with the jpeglib version resolved on your platform.

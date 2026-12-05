@@ -42,7 +42,7 @@ is left as future work. See the manuscript, Section 6.6.
 
 ---
 
-## v2.1 — encoder-shift study and strict verification
+## Encoder-shift study and strict verification
 
 The manuscript's channel is Pillow/libjpeg with IJG tables, and the
 verification loop uses that same encoder, so the headline numbers at the
@@ -100,16 +100,16 @@ python security_encoder.py       # DCTR detectability (~55 min on 2 cores)
 python test_mqras.py              # automated checks
 ```
 
-**Strict verification.** `embed` now raises `mqrdm_jpeg.CoverUnsuitable` when the
-stego does not decode on every verification channel (previously it returned the
-image with `verified=False`). Experiment drivers pass `strict=False` so failures
-are still counted; with default parameters the stego bytes are identical to v2.0.
+**Strict verification.** `embed` raises `mqrdm_jpeg.CoverUnsuitable` when the
+stego does not decode on every verification channel, so an unverified image is
+never returned. Experiment drivers pass `strict=False`, which scores such covers
+instead of raising, so they still count as failures in the reported rates.
 Presets: `J.PRESETS["paper"]`, `J.PRESETS["encoder-robust"]` (= MQ-RAS-T6);
 `platform_test.py` reads `MQRAS_PRESET`.
 
 ---
 
-## v2.4 — Validation on real social-network platforms
+## Validation on real social-network platforms
 
 The stego images in `platform_kit/` (41 at the paper preset, 20 at the
 encoder-robust preset, each carrying a **64-byte** message to match the paper's
